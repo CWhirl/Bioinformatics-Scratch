@@ -1,0 +1,9 @@
+/BioPython/ncbi_dataset
+
+Add-Content .gitignore "*.fna"
+Add-Content .gitignore "*.fasta"
+Add-Content .gitignore "*.fa"
+Add-Content .gitignore "*.fastq"
+Add-Content .gitignore "*.fq"
+Add-Content .gitignore "*.gz"BioPython/ncbi_dataset/
+*.fna
